@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+}
+
+body.dark {
+  background-color: #0b1220;
+  color: #e2e8f0;
+}
+
+.container-max {
+  max-width: 1200px;
+}
